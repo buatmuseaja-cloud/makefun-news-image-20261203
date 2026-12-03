@@ -1,7 +1,21 @@
-# The World in One Image — 3 December 2026
+# makefun-news-image-20261203
 
-A newspaper front page that sums up 3 December 2026's world news in one
-1024×1024 image, for the make.fun news-image bounty.
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/buatmuseaja-cloud/makefun-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/buatmuseaja-cloud/makefun-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
+A newspaper front page that sums up 3 December 2026's world news in one 1024×1024 image, for the make.fun news-image bounty.
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+# -> out/entry.png (1024×1024, 114,495 bytes)
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=39f143c3&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
 
 ## What it carries
 
@@ -32,10 +46,3 @@ rendered in Python with Pillow from the verified facts above and stored as
 provides, after checking it against the gate (whole PNG, at most 1 MiB, at
 most 1024×1024 px). No network, no clock, no randomness: every run produces
 the same bytes.
-
-## Run it
-
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-# -> out/entry.png (1024×1024, 114,495 bytes)
-```
